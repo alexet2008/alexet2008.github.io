@@ -1,0 +1,261 @@
+/* ===== RESETEO DE ESTILOS (Punto 9) ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== ESTILOS GENERALES (Puntos 3, 4, 5, 6, 14, 18) ===== */
+body {
+    font-family: 'Merriweather', Georgia, serif; /* Punto 14: Google Fonts */
+    background-color: #f4f6f9; /* Punto 5: Hexadecimal */
+    color: rgb(30, 41, 59); /* Punto 4: RGB */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-size: 1rem; /* Punto 18: rem */
+}
+
+/* ===== CABECERA Y PIE (Punto 16: Modelo de cajas) ===== */
+header, footer {
+    background-color: #1e3a5f; /* Punto 5: Azul marino Hexadecimal */
+    color: oklch(97% 0.01 240); /* Punto 6: OKLCH */
+    text-align: center; /* Punto 10: Centrado de texto */
+    padding: 1.5rem 1rem; /* Punto 16: padding */
+    border-bottom: 4px solid #c85a32; /* Punto 16: border terracota */
+    margin-bottom: 1rem; /* Punto 16: margin */
+}
+
+/* ===== PIE DE PÁGINA ===== */
+footer {
+    border-bottom: none;
+    border-top: 4px solid #c85a32;
+    margin-top: 2rem;
+    margin-bottom: 0;
+    font-size: 0.9em; /* Punto 18: em */
+}
+
+/* ===== TÍTULOS ===== */
+h1 {
+    font-size: 2.4rem; /* Punto 18: rem */
+    margin-bottom: 0.5rem;
+    text-align: center; /* Punto 10 */
+}
+
+h2 {
+    color: #1e3a5f; /* Punto 5 */
+    font-size: 1.8rem; /* Punto 18 */
+    margin: 1.5rem 0;
+    text-align: center; /* Punto 10 */
+}
+
+/* ===== ID ÚNICO (Punto 8) ===== */
+#nombre-restaurante, #carta-platos {
+    font-size: 1.2rem; /* Punto 18 */
+    color: #1e3a5f; /* Punto 5 */
+    background-color: oklch(94% 0.03 50); /* Punto 6: OKLCH */
+    padding: 1.5rem;
+    border-radius: 0.6rem;
+    border: 2px solid #c85a32;
+}
+
+/* ===== ICONOS GOOGLE FONTS (Punto 15) ===== */
+.material-symbols-outlined {
+    vertical-align: middle;
+    color: #c85a32;
+    font-size: 1.8rem;
+}
+
+/* ===== NAVEGACIÓN (Puntos 12, 19) ===== */
+nav {
+    background-color: #c85a32; /* Punto 5: Terracota */
+    text-align: center; /* Punto 10 */
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+nav ul {
+    list-style: square; /* Punto 19: Cuadrado */
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: rgb(255, 255, 255); /* Punto 4: RGB */
+    text-decoration: none; /* Punto 12: Quitar subrayado */
+    font-weight: bold;
+    font-size: 1rem; /* Punto 18 */
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* ===== CONTENIDO PRINCIPAL (Punto 11) ===== */
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Punto 11: Centrado de elementos */
+    padding: 2rem 1rem;
+}
+
+/* ===== CLASES DE CONTENEDOR Y BOTONES (Punto 7) ===== */
+.contenedor-principal {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 4px 12px rgba(30, 58, 95, 0.1);
+    max-width: 850px;
+    width: 100%;
+    text-align: left;
+}
+
+.texto-centrado {
+    text-align: center; /* Punto 10 */
+}
+
+.boton-descarga {
+    display: inline-block;
+    background-color: #1e3a5f;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 0.5rem;
+    margin-top: 1rem;
+    font-weight: bold;
+}
+
+/* ===== LISTAS DE RECETAS E INGREDIENTES (Punto 19) ===== */
+main ul {
+    list-style-type: square; /* Punto 19: Cuadrado */
+    margin-left: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+main ol {
+    margin-left: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+main li {
+    margin: 0.6rem 0;
+    font-size: 1.05em; /* Punto 18: em */
+}
+
+main ul a {
+    text-decoration: none; /* Punto 12 */
+    color: #c85a32; /* Punto 5 */
+    font-weight: bold;
+}
+
+main ul a:hover {
+    text-decoration: underline;
+    color: #1e3a5f;
+}
+
+/* ===== IMÁGENES (Punto 11) ===== */
+img {
+    max-width: 100%;
+    width: 28rem;
+    height: auto;
+    border-radius: 0.5rem;
+    display: block;
+    margin: 1rem auto; /* Punto 11: Centrado */
+    border: 3px solid #1e3a5f;
+}
+
+/* ===== TABLAS (Punto 13) ===== */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 1.5rem;
+}
+
+th, td {
+    border: 1px solid #c85a32; /* Punto 5 */
+    padding: 0.75rem;
+    text-align: center; /* Punto 10 */
+}
+
+thead {
+    background-color: #1e3a5f; /* Punto 5 */
+    color: #ffffff;
+}
+
+tfoot {
+    background-color: rgb(226, 232, 240); /* Punto 4: RGB */
+    font-weight: bold;
+}
+
+/* ===== FILAS PARES, IMPARES Y HOVER (Punto 17) ===== */
+tbody tr:nth-child(even) {
+    background-color: rgb(235, 241, 248); /* Punto 4: RGB */
+}
+
+tbody tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+tbody tr:hover {
+    background-color: oklch(72% 0.14 40); /* Punto 6: OKLCH terracota */
+    color: #ffffff;
+    cursor: pointer;
+}
+
+/* ===== FORMULARIOS ===== */
+form {
+    margin-top: 1.5rem;
+    text-align: left;
+    width: 100%;
+    max-width: 600px;
+}
+
+form div {
+    margin-bottom: 1rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.4rem;
+    font-weight: bold;
+    color: #1e3a5f; /* Punto 5 */
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="time"],
+input[type="number"],
+select,
+textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid rgb(148, 163, 184); /* Punto 4: RGB */
+    border-radius: 0.5rem;
+    font-size: 1rem; /* Punto 18 */
+    font-family: 'Merriweather', serif;
+}
+
+button,
+input[type="submit"],
+input[type="reset"] {
+    background-color: #1e3a5f; /* Punto 5 */
+    color: #ffffff;
+    padding: 0.9rem 1.8rem;
+    border: none;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    margin-top: 1rem;
+    font-size: 1rem; /* Punto 18 */
+    font-weight: bold;
+}
+
+button:hover,
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    background-color: #c85a32; /* Punto 5 */
+}
