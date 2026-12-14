@@ -1,0 +1,88 @@
+/* ===== RESETEO DE ESTILOS (Punto 9) ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== ESTILOS GENERALES (Puntos 4, 5, 14, 18) ===== */
+body {
+    font-family: 'Poppins', sans-serif; /* Punto 14: Google Fonts */
+    background-color: rgb(238, 245, 241); /* Punto 4: RGB */
+    color: #1f2d27; /* Punto 5: Hexadecimal */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-size: 1rem; /* Punto 18: rem */
+}
+
+/* ===== CABECERA Y PIE (Puntos 5, 10, 16) ===== */
+.estilo-cabecera-pie {
+    background-color: #14533c; /* Punto 5: Hexadecimal */
+    color: rgb(255, 255, 255); /* Punto 4: RGB */
+    text-align: center; /* Punto 10: Centrado de texto */
+    padding: 1.5rem; /* Punto 16: padding */
+    border-bottom: 4px solid #e09f3e; /* Punto 16: border */
+    margin-bottom: 1rem; /* Punto 16: margin */
+}
+
+/* ===== ID ÚNICO DEL ALUMNO (Puntos 6, 8, 18) ===== */
+#nombre-alumno {
+    font-size: 2.2em; /* Punto 18: em */
+    font-weight: bold;
+    background: linear-gradient(to right, oklch(85% 0.14 95), oklch(96% 0.04 140)); /* Punto 6: OKLCH */
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+/* ===== MENÚ DE NAVEGACIÓN (Puntos 4, 12, 19) ===== */
+nav {
+    background-color: rgb(15, 61, 44); /* Punto 4: RGB */
+    text-align: center; /* Punto 10 */
+    padding: 0.8rem;
+}
+
+nav ul {
+    list-style: square; /* Punto 19: Cuadrado en listas */
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+nav a {
+    color: #ffffff; /* Punto 5: Hexadecimal */
+    text-decoration: none; /* Punto 12: Sin subrayado */
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #e09f3e;
+}
+
+/* ===== CONTENIDO PRINCIPAL (Punto 11) ===== */
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Punto 11: Centrado de elementos */
+    padding: 2.5rem 1.2rem;
+    text-align: center;
+}
+
+/* ===== CLASE CONTENEDOR (Puntos 7, 16) ===== */
+.contenedor-principal {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 0.8rem;
+    border: 1px solid rgb(200, 220, 210);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    max-width: 800px;
+    width: 100%;
+}
+
+/* ===== IMAGEN DE PORTADA (Punto 11) ===== */
+.logo-inicio {
+    max-width: 300px;
+    margin: 1.5rem auto 0 auto;
+    display: block;
+}
