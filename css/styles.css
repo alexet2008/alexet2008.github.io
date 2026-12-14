@@ -1,88 +1,260 @@
-/* ===== RESETEO DE ESTILOS (Punto 9) ===== */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* ===== ESTILOS GENERALES (Puntos 4, 5, 14, 18) ===== */
+/*  ESTILOS GENERALES  */
 body {
-    font-family: 'Poppins', sans-serif; /* Punto 14: Google Fonts */
-    background-color: rgb(238, 245, 241); /* Punto 4: RGB */
-    color: #1f2d27; /* Punto 5: Hexadecimal */
+    font-family: 'Merriweather', Georgia, serif; 
+    background-color: #f4f6f9; 
+    color: rgb(30, 41, 59); 
     display: flex;
     flex-direction: column;
     min-height: 100vh;
-    font-size: 1rem; /* Punto 18: rem */
+    font-size: 1rem; 
 }
 
-/* ===== CABECERA Y PIE (Puntos 5, 10, 16) ===== */
-.estilo-cabecera-pie {
-    background-color: #14533c; /* Punto 5: Hexadecimal */
-    color: rgb(255, 255, 255); /* Punto 4: RGB */
-    text-align: center; /* Punto 10: Centrado de texto */
-    padding: 1.5rem; /* Punto 16: padding */
-    border-bottom: 4px solid #e09f3e; /* Punto 16: border */
-    margin-bottom: 1rem; /* Punto 16: margin */
+/*  CABECERA Y PIE  */
+header, footer {
+    background-color: #1e3a5f; 
+    color: oklch(97% 0.01 240); 
+    text-align: center; 
+    padding: 1.5rem 1rem; 
+    border-bottom: 4px solid #c85a32; 
+    margin-bottom: 1rem; 
 }
 
-/* ===== ID ÚNICO DEL ALUMNO (Puntos 6, 8, 18) ===== */
-#nombre-alumno {
-    font-size: 2.2em; /* Punto 18: em */
-    font-weight: bold;
-    background: linear-gradient(to right, oklch(85% 0.14 95), oklch(96% 0.04 140)); /* Punto 6: OKLCH */
-    -webkit-background-clip: text;
-    color: transparent;
+/* PIE DE PÁGINA  */
+footer {
+    border-bottom: none;
+    border-top: 4px solid #c85a32;
+    margin-top: 2rem;
+    margin-bottom: 0;
+    font-size: 0.9em; 
 }
 
-/* ===== MENÚ DE NAVEGACIÓN (Puntos 4, 12, 19) ===== */
+/* TÍTULOS */
+h1 {
+    font-size: 2.4rem; 
+    margin-bottom: 0.5rem;
+    text-align: center; 
+}
+
+h2 {
+    color: #1e3a5f; 
+    font-size: 1.8rem; 
+    margin: 1.5rem 0;
+    text-align: center; 
+}
+
+/*  ID ÚNICO  */
+#nombre-restaurante, #carta-platos {
+    font-size: 1.2rem; /* Punto 18 */
+    color: #1e3a5f; /* Punto 5 */
+    background-color: oklch(94% 0.03 50); /* Punto 6: OKLCH */
+    padding: 1.5rem;
+    border-radius: 0.6rem;
+    border: 2px solid #c85a32;
+}
+
+/*  ICONOS GOOGLE FONTS */
+.material-symbols-outlined {
+    vertical-align: middle;
+    color: #c85a32;
+    font-size: 1.8rem;
+}
+
+/*  NAVEGACIÓN  ===== */
 nav {
-    background-color: rgb(15, 61, 44); /* Punto 4: RGB */
-    text-align: center; /* Punto 10 */
-    padding: 0.8rem;
+    background-color: #c85a32; 
+    text-align: center; 
+    padding: 1rem;
+    margin-bottom: 1rem;
 }
 
 nav ul {
-    list-style: square; /* Punto 19: Cuadrado en listas */
+    list-style: square; 
     display: flex;
     justify-content: center;
     gap: 1.5rem;
+    flex-wrap: wrap;
 }
 
 nav a {
-    color: #ffffff; /* Punto 5: Hexadecimal */
-    text-decoration: none; /* Punto 12: Sin subrayado */
+    color: rgb(255, 255, 255); 
+    text-decoration: none; 
     font-weight: bold;
+    font-size: 1rem; 
 }
 
 nav a:hover {
-    color: #e09f3e;
+    text-decoration: underline;
 }
 
-/* ===== CONTENIDO PRINCIPAL (Punto 11) ===== */
+/* CONTENIDO PRINCIPAL */
 main {
     flex: 1;
     display: flex;
     flex-direction: column;
-    align-items: center; /* Punto 11: Centrado de elementos */
-    padding: 2.5rem 1.2rem;
-    text-align: center;
+    align-items: center; 
+    padding: 2rem 1rem;
 }
 
-/* ===== CLASE CONTENEDOR (Puntos 7, 16) ===== */
+/*  CLASES DE CONTENEDOR Y BOTONES  */
 .contenedor-principal {
     background-color: #ffffff;
     padding: 2rem;
-    border-radius: 0.8rem;
-    border: 1px solid rgb(200, 220, 210);
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
-    max-width: 800px;
+    border-radius: 1rem;
+    box-shadow: 0 4px 12px rgba(30, 58, 95, 0.1);
+    max-width: 850px;
     width: 100%;
+    text-align: left;
 }
 
-/* ===== IMAGEN DE PORTADA (Punto 11) ===== */
-.logo-inicio {
-    max-width: 300px;
-    margin: 1.5rem auto 0 auto;
+.texto-centrado {
+    text-align: center; 
+}
+
+.boton-descarga {
+    display: inline-block;
+    background-color: #1e3a5f;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 0.5rem;
+    margin-top: 1rem;
+    font-weight: bold;
+}
+
+/* LISTAS DE RECETAS E INGREDIENTES  */
+main ul {
+    list-style-type: square; 
+    margin-left: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+main ol {
+    margin-left: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+main li {
+    margin: 0.6rem 0;
+    font-size: 1.05em;
+}
+
+main ul a {
+    text-decoration: none; 
+    color: #c85a32; 
+    font-weight: bold;
+}
+
+main ul a:hover {
+    text-decoration: underline;
+    color: #1e3a5f;
+}
+
+/*  IMÁGENES */
+img {
+    max-width: 100%;
+    width: 28rem;
+    height: auto;
+    border-radius: 0.5rem;
     display: block;
+    margin: 1rem auto; 
+    border: 3px solid #1e3a5f;
+}
+
+/* TABLAS */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 1.5rem;
+}
+
+th, td {
+    border: 1px solid #c85a32; 
+    padding: 0.75rem;
+    text-align: center; /* Punto 10 */
+}
+
+thead {
+    background-color: #1e3a5f; 
+    color: #ffffff;
+}
+
+tfoot {
+    background-color: rgb(226, 232, 240); 
+    font-weight: bold;
+}
+
+/* FILAS */
+tbody tr:nth-child(even) {
+    background-color: rgb(235, 241, 248); 
+}
+
+tbody tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+tbody tr:hover {
+    background-color: oklch(72% 0.14 40); 
+    color: #ffffff;
+    cursor: pointer;
+}
+
+/* FORMULARIOS */
+form {
+    margin-top: 1.5rem;
+    text-align: left;
+    width: 100%;
+    max-width: 600px;
+}
+
+form div {
+    margin-bottom: 1rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.4rem;
+    font-weight: bold;
+    color: #1e3a5f; 
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="time"],
+input[type="number"],
+select,
+textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid rgb(148, 163, 184); 
+    border-radius: 0.5rem;
+    font-size: 1rem; 
+    font-family: 'Merriweather', serif;
+}
+
+button,
+input[type="submit"],
+input[type="reset"] {
+    background-color: #1e3a5f; 
+    color: #ffffff;
+    padding: 0.9rem 1.8rem;
+    border: none;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    margin-top: 1rem;
+    font-size: 1rem; 
+    font-weight: bold;
+}
+
+button:hover,
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    background-color: #c85a32; 
 }
